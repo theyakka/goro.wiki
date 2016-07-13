@@ -2,4 +2,5 @@
 
 # The Goro Guide
 
-
+[Features] (https://github.com/goposse/goro/wiki/GettingStarted)
+[Routing] (https://github.com/goposse/goro/wiki/Routing)
