@@ -14,6 +14,13 @@ After that is done, you can attach your `Handler` or `handlerFunc`. Goro uses a 
 router.Add("GET", "/users/:id").HandleFunc(myHandlerFunc)
 ```
 
+You can also create `Route` objects and assign them separately if you prefer to set up your workflow that way.
+
+```go
+route := goro.NewRoute("GET", "/users/:id").HandleFunc(myHandlerFunc)
+router.Use(route)
+```
+
 ## Format options
 
 Goro routes accept 3 types of path segments:
