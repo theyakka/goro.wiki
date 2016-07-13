@@ -8,7 +8,7 @@ To add a route using it's path format:
 router.Add("GET", "/users/:id")
 ```
 
-After that is done, you can attach your `Handler` or `handlerFunc`. Goro uses a `Context`-based `ContextHandler` and/or `ContextHandlerFunc` as opposed to the out of the box definitions.
+After that is done, you can attach your `http.Handler` or `http.HandlerFunc`. Goro uses plain old Go http handler types so it's safely interchangeable with plain old Go.
 
 ```go
 router.Add("GET", "/users/:id").HandleFunc(myHandlerFunc)
