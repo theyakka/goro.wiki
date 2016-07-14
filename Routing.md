@@ -34,3 +34,10 @@ Goro routes accept 3 types of path segments:
 Variables will be substituted exactly as they are defined so you can add multiple path segements into 1 variable if you like. They can also include wildcard segments. For example, if you define the following variable `$userIdPart = /users/:id`, then the definition `/$userIdPart` will result in a final path format value of `/users/:id`.
 
 This in turn will be passed into the matcher and if wildcard values are found they will be assigned to params.
+
+
+# Static files
+
+Static files can be served using two different approaches:
+1. Using the `AddStatic` or `AddStaticWithPrefix` functions on the `Router`
+2. Using a catch-all route and serving the file manually
