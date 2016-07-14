@@ -43,6 +43,6 @@ Static files can be served using two different approaches:
 1. The `AddStatic` or `AddStaticWithPrefix` functions on the `Router`
 2. A catch-all route and serving the file manually
 
-## `AddStatic(WithPrefix)`
+## AddStatic/AddStaticWithPrefix
 
 ## Catch-all static route
