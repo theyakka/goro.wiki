@@ -8,3 +8,6 @@ Let's get started.
 
 1. [Features] (https://github.com/goposse/goro/wiki/GettingStarted)
 2. [Routing] (https://github.com/goposse/goro/wiki/Routing)
+3. [Subdomains] (https://github.com/goposse/goro/wiki/Subdomains)
+4. [Filters] (https://github.com/goposse/goro/wiki/Filter)
+5. [Caching] (https://github.com/goposse/goro/wiki/Caching)
