@@ -25,9 +25,9 @@ router.Use(route)
 
 Goro routes accept 3 types of path segments:
 
-- *Fixed values* - These segments will be matched exactly. e.g.: /users
-- *Wildcard values / params* - These segments will accept any value during matching and be saved so you can access them later. They always start with a colon (**:**). e.g.: /:id
-- *Variables* - These segments will substitute a pre-defined variable value set by you using `router.SetStringVariable(..)`. Variables always start with a dollar sign (**$**). e.g.: /$userIdPart.
+- *Fixed values* - These segments will be matched exactly. e.g.: `/users`.
+- *Wildcard values / params* - These segments will accept any value during matching and be saved so you can access them later. They always start with a colon (**:**). e.g.: `/:id`.
+- *Variables* - These segments will substitute a pre-defined variable value set by you using `router.SetStringVariable(..)`. Variables always start with a dollar sign (**$**). e.g.: `/$userIdPart`.
 
 ### Variables
 
