@@ -39,5 +39,10 @@ This in turn will be passed into the matcher and if wildcard values are found th
 # Static files
 
 Static files can be served using two different approaches:
-1. Using the `AddStatic` or `AddStaticWithPrefix` functions on the `Router`
-2. Using a catch-all route and serving the file manually
+
+1. The `AddStatic` or `AddStaticWithPrefix` functions on the `Router`
+2. A catch-all route and serving the file manually
+
+## `AddStatic(WithPrefix)`
+
+## Catch-all static route
