@@ -45,4 +45,16 @@ Static files can be served using two different approaches:
 
 ## AddStatic / AddStaticWithPrefix
 
+### How it plays nicely with other routes
+
+The `AddStatic` and `AddStaticWithPrefix` functions operate as special routes within the `Router`. In order to allow for flexible static path matching whilst not interfering with the regular routing operations, there are a couple of "rules" (or hierarchies) to consider:
+
+1. Normal `Route`s (including catch-alls) will be matched first; but
+2. If a *non-catch-all* is found, then we will use that; otherwise
+3. If a *catch-all* is found, we will check first to see if there is a static match before executing the catch-all
+
+Make sense?
+
+If not, here is a longer example:
+
 ## Catch-all static route
