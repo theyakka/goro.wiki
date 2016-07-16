@@ -1,4 +1,4 @@
-# Adding `Route`s
+# Adding Routes
 
 Goro uses a unified `.Add` function for all method types, as opposed to functions like `.GET`, `.POST`, etc to make it easy to move your code around. Also, Goro does not attach any `Handler` assignments to the route in the `.Add` function. This allows for flexible assignment of functionality to routes and allows you to split your code up however you want to.
 
