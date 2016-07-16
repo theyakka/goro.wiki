@@ -9,3 +9,17 @@ Goro is LOADED with features, but no bloat.
 - Static asset mapping
 - Support for subdomains
 - Handler chaining built-in
+
+# Installation
+
+To install, run:
+
+```
+go get -u github.com/goposse/goro
+```
+
+You can then import goro using:
+
+```
+import github.com/goposse/goro
+```
