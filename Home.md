@@ -8,7 +8,7 @@ Welcome to the Goro Guide. The information here should be enough to get you up a
 
 Let's get started.
 
-1. [Features] (https://github.com/goposse/goro/wiki/GettingStarted)
+1. [Getting Started] (https://github.com/goposse/goro/wiki/Getting%20Started)
 2. [Routing] (https://github.com/goposse/goro/wiki/Routing)
 3. [Subdomains] (https://github.com/goposse/goro/wiki/Subdomains)
 4. [Filters] (https://github.com/goposse/goro/wiki/Filter)
