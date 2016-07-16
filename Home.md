@@ -2,6 +2,8 @@
 
 # The Goro Guide
 
+**NOTE:** Goro requires Go 1.7+ as it uses the latest `Context` features integrated as of version 1.7. Make sure you're running a Go 1.7 release candidate or tip release.
+
 Welcome to the Goro Guide. The information here should be enough to get you up and running in no time so you can spend more time on actually building out your next big idea than worrying about how a router actually works.
 
 Let's get started.
