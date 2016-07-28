@@ -13,3 +13,7 @@ Let's get started.
 3. [Subdomains] (https://github.com/goposse/goro/wiki/Subdomains)
 4. [Filters] (https://github.com/goposse/goro/wiki/Filter)
 5. [Caching] (https://github.com/goposse/goro/wiki/Caching)
+
+As a bonus here are some "recipes" to get you started:
+
+1. [Store form parameters in `Context`](https://github.com/goposse/goro/wiki/Store form parameters in Context)
